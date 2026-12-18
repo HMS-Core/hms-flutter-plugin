@@ -85,7 +85,6 @@ public class HmsMap
         if (flutterPluginBinding == null) {
             return;
         }
-        activityPluginBinding.getActivity().getIntent().putExtra("background_mode", "transparent");
         registrarActivityHashCode = activityPluginBinding.getActivity().hashCode();
         lifecycle = ((HiddenLifecycleReference) activityPluginBinding.getLifecycle()).getLifecycle();
         lifecycle.addObserver(this);
